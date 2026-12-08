@@ -36,7 +36,7 @@
     jq
     kdePackages.kpat
     zed-editor
-    jetbrains.rider
+    # jetbrains.rider
 
     (pkgs.writeShellScriptBin "riderw" ''
       set -euo pipefail
