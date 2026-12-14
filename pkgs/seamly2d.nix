@@ -19,13 +19,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "seamly2d";
-  version = "2026.12.7.131";
+  version = "2026.12.14.136";
 
   src = fetchFromGitHub {
     owner = "FashionFreedom";
     repo = "Seamly2D";
-    rev = "v2026.12.7.131";
-    sha256 = "1kncnv1ywhvpsscb90fkhz71cy6qycsn1swgp5p7xblyzvhg4wnb"; # filled by update script
+    rev = "v2026.12.14.136";
+    sha256 = "0xrjr95ywzqd8l1anmyy0sh7897s1mbyn8rbycpgb1yxdnlck7dq"; # filled by update script
   };
 
   nativeBuildInputs = with qt6; [
